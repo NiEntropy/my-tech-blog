@@ -1,0 +1,14 @@
+# dependencies and build output
+node_modules/
+.next/
+out/
+
+# local configuration and logs
+.env*.local
+*.log
+
+# Vercel project link
+.vercel/
+
+# TypeScript cache
+*.tsbuildinfo
